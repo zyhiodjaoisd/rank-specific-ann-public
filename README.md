@@ -3,7 +3,11 @@
 **Rank-Specific ANN Errors and Evidence Coverage in Multi-Hop Retrieval**  
 Yuhang Zhou · University of Electronic Science and Technology of China · [ORCID](https://orcid.org/0009-0009-0899-8614)
 
-**Release 2.0.0** · [MIT for original code and CC BY 4.0 for original measurements and documentation](RIGHTS.md). Third-party rights are excluded.
+**Release 2.1.0** · [MIT for original code and CC BY 4.0 for original measurements and documentation](RIGHTS.md). Third-party rights are excluded.
+
+[Version DOI 10.5281/zenodo.25458799](https://doi.org/10.5281/zenodo.25458799) · [GitHub release](https://github.com/zyhiodjaoisd/rank-specific-ann-public/releases/tag/v2.1.0)
+
+**New in 2.1.0.** The [implementation and host checks](checks/README.md) add hnswlib 0.8.0 on three paired builds and fixed Faiss comparisons on a second physical host. Run [the offline audit](#2-replay-the-observations-offline) for both the original results and these additions. For the original package see [2.0.0](https://doi.org/10.5281/zenodo.25446775).
 
 Start here. This archive combines the original software and summaries with the cohort generator, numerical observations and replay tools. It needs no author account, access request, reviewer key, supplementary attachment or private repository. The supplied commands run locally. The nested study and aggregate directories preserve [the earlier release](https://doi.org/10.5281/zenodo.25422974) byte for byte. References there to a separate selection or evidence package describe that earlier release. Follow the top-level instructions for this version.
 
@@ -16,7 +20,7 @@ Start here. This archive combines the original software and summaries with the c
 
 ## 1. Extract once and check integrity
 
-Use a clean, short path. Work inside the extracted artifact directory. Keep downloads, Python environments and generated files in sibling directories. Check the ZIP digest against the distribution record before running any code. The internal manifest checks every other shipped file and rejects missing, additional, linked or changed files.
+Use artifact.zip from the release assets or the Zenodo record. A Git working copy has extra metadata and will fail the strict file inventory. Use a clean, short path. Work inside the extracted artifact directory. Keep downloads, Python environments and generated files in sibling directories. Check the ZIP digest against the distribution record before running any code. The internal manifest checks every other shipped file and rejects missing, additional, linked or changed files.
 
 ~~~sh
 python -I -B -S audit.py --inventory

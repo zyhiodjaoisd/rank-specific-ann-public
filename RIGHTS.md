@@ -1,8 +1,8 @@
 # Rights, provenance and reuse
 
-**Yuhang Zhou · Version 2.0.0 · 2026**
+**Yuhang Zhou · Version 2.1.0 · 2026**
 
-This distribution uses two licenses for distinct contributions. They apply only to rights held by the author. Credit Yuhang Zhou, *When Recall@5 Misleads*, version 2.0.0, [source and release](https://github.com/zyhiodjaoisd/rank-specific-ann-public/releases/tag/v2.0.0).
+This distribution uses two licenses for distinct contributions. They apply only to rights held by the author. Credit Yuhang Zhou, *When Recall@5 Misleads*, version 2.1.0, [source and release](https://github.com/zyhiodjaoisd/rank-specific-ann-public/releases/tag/v2.1.0).
 
 | Material | Terms |
 |---|---|
@@ -25,3 +25,6 @@ When reusing material under CC BY 4.0, give appropriate credit, retain applicabl
 * Obtain software dependencies and BGE, E5, Qwen, Gemma or Mistral NeMo model files from their providers under the applicable terms. See study/rebuild/readers.py and study/tools for the model versions.
 
 Checksums verify integrity. Locally regenerated workspaces can contain third-party text, source IDs, annotations, model outputs and derived representations. Check applicable permissions and attribution obligations separately before redistributing any such material.
+
+
+The checks directory includes original C++ and Python experiment programs, documentation and numerical observations under the same division of rights. The [hnswlib 0.8.0 dependency](https://pypi.org/project/hnswlib/0.8.0/) is obtained separately. No upstream header, model, raw text, original reader response, service credentials, machine log or index binary is added in this version.

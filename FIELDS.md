@@ -29,3 +29,7 @@ The files below are in measurements/. They extend the observation tables in evid
 * paired_paths.npz stores positions in the generated collection for the two main seed-11 paths. A negative value marks padding. These positions support reconstruction of the NeMo disagreement set.
 * main, wiki, bge and mini NPZ files record retrieval measurements for historical controls. Document positions refer to regenerated corpora. Row, ptr and ip encode the sequence of inner-product requests, their offsets and values. The replay checks the order of requested document positions and output arrays against targets.json. Those positions and other numeric measurements can be linked back to public material.
 * placement.npz, layouts.json and windows.csv support a separate placement diagnostic with 128,000 request timings. counters.json supports the event-counter diagnostic with 64,000 requests. Only the validated CORE event group is used. No additional throughput samples are pooled with the main experiment.
+
+## Additional measurements in 2.1.0
+
+See [checks/FIELDS.md](checks/FIELDS.md) for the hnswlib calibration and paired evaluation outcomes, and for the Hygon and Ryzen clocks. The Hygon subset repeats measurements already in the original service grid. Do not pool them as extra runs.

@@ -1,0 +1,34 @@
+{
+  "exact5": "4dc01e25b5bf9829c304405eca1b3d276c738fc40241e51d7049ebfad88a60a5",
+  "headers": {
+    "bruteforce.h": "da1f179e99d8e5a4c39b5db0c681bccf3c63e797aaa4982620519f8e001cb2c6",
+    "hnswalg.h": "0fb2c1b1d3aae1ea959b536f96844f3f3ae6a2f32ce063f2c31f93d84a7e5c32",
+    "hnswlib.h": "54403db81f55fd28246114c5c9f683e663a2a55ad64903b56578c73e6db5ad2c",
+    "space_ip.h": "6a89b5275527fe3592a9b02ea4fc50293fdc68cbd9f7c1ec13683581e1ebbaf7",
+    "space_l2.h": "c599d024657896412250b4fde1a95e39f8bc55cccd263f36c8948fa35779edf1",
+    "stop_condition.h": "930da73eead77dff0c8c9f3281c5d12250051c90ef98fcfbab8f5f307bdae8d9",
+    "visited_list_pool.h": "8e5bab8d12b5ef26e3b603b656b8a1acba6738498d1d98f44c9fdb1cb0e25110"
+  },
+  "quality": {
+    "fp32.npy": "eee006d27f9f9277215ef65f3143046354f08d166021c676f21817bb39cf7cd1",
+    "fp32_q.npy": "e45a16eb2d53e63f07334e5adea4c976ad3439f1d2d4f4700582553a3e9aabb9",
+    "gold.npy": "0c791c53dcda995609a8fa9ea7623eeb47bb49aa7c37a5f409ad1e52f23699fe",
+    "neighbors.i32": "543199d54336c8cb92421d0adde059f26cbd312b769ae27d2fff2a303dab15cc",
+    "offsets.npy": "39786b32c097e65496a786b3b9508b171da211e4542fcf7416decafa1fc1ce17"
+  },
+  "reference": {
+    "E128": "3e65e0abd984fe9ce06dd0ca1a398fb0da616dcfab80126af240f0b69faf4f46",
+    "E256": "d4bda260a758f7fbd0432fd9c2e3d14ddb683bcad6177ba78e9e54784adbcdaf",
+    "P48x200": "d671a1f47b795a474edc87d8972464cdfa7375bc0afbad0d870e30f0d039ddda",
+    "P64x200": "d9c99b4b964d69b5d7c319c567edcc7ce45ff27bc67a728c27dc93128ecff242"
+  },
+  "service": {
+    "11_E.index": "b71a439bf39cd7dc098e67b66339c25ecff1123d36000708d3a4a8eb50a86dae",
+    "11_P.index": "786d7d0e548fcf417dd369d46d0cf2cd10763e926421fd8bc206f1e40bfdfd13",
+    "11_order.npy": "ed4aa0c386856cfbf785401109bb02e06a7b66ddf2b16db29493f7ef923dfb25",
+    "docs.npy": "eee006d27f9f9277215ef65f3143046354f08d166021c676f21817bb39cf7cd1",
+    "fp32_q.npy": "e45a16eb2d53e63f07334e5adea4c976ad3439f1d2d4f4700582553a3e9aabb9",
+    "neighbors.i32": "543199d54336c8cb92421d0adde059f26cbd312b769ae27d2fff2a303dab15cc",
+    "offsets.npy": "39786b32c097e65496a786b3b9508b171da211e4542fcf7416decafa1fc1ce17"
+  }
+}

@@ -11,6 +11,14 @@ The commands below assume the directories from Step 3 of [README](README.md). Us
 | Cross-corpus and encoder controls | study/checks, study/tables and study/rebuild/transfer.py | Transfer and historical 2Wiki commands below |
 | Reader outcomes | measurements/reference_counts.npz, paths/restore.py and numeric.py | Reader commands below |
 
+## Checks added in 2.1.0
+
+Section 3.4 uses [checks/quality.py](checks/quality.py) and graph.cpp. Section 5.5 and Table 5 use [checks/stage.py](checks/stage.py) and repeat.py with the same service kernels. See the [commands and system requirements](checks/README.md). To replay just these additions, run the following from the artifact root.
+
+~~~sh
+python -B checks/replay.py
+~~~
+
 ## Scope of the historical replay
 
 The input builder sorts source IDs and normalized texts and applies the historical filters, permutations and digest orderings. It reserves 2,600 early training examples. The additional 400 cases exclude prior text and supports. The holdout has 4,000 distinct supports. The original exclusion intake duplicated 100 validation examples. Those examples are included once here through the full validation set. The serialization of the intake differs, with a separate digest. Final rows, labels, split and question tokens retain their original checks.

@@ -76,6 +76,7 @@ def main():
     run(ROOT/'paths/restore.py')
     run(ROOT/'service/evidence.py')
     run(ROOT/'numeric.py')
+    run(ROOT/'checks/replay.py')
     print('PASS offline numerical replay. No trial hardware or model inference used.')
 
 
