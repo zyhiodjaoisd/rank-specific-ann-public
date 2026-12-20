@@ -1,0 +1,645 @@
+{
+  "calibration_sha": "8f25c77c0f4dad108f2479452bddfe725c073c8eeaf794ecc68c98e8b64679c1",
+  "choices": [
+    {
+      "budget": "0.5ms",
+      "cal_value": "NA",
+      "candidates": 0,
+      "choice": "NA",
+      "limit_ms": 0.5,
+      "metric": "r5_pct",
+      "rule": "Recall5",
+      "selected_cal_p95_ms": "NA"
+    },
+    {
+      "budget": "0.5ms",
+      "cal_value": "NA",
+      "candidates": 0,
+      "choice": "NA",
+      "limit_ms": 0.5,
+      "metric": "r1_pct",
+      "rule": "Recall1",
+      "selected_cal_p95_ms": "NA"
+    },
+    {
+      "budget": "0.5ms",
+      "cal_value": "NA",
+      "candidates": 0,
+      "choice": "NA",
+      "limit_ms": 0.5,
+      "metric": "first_in_five_pct",
+      "rule": "FirstInFive",
+      "selected_cal_p95_ms": "NA"
+    },
+    {
+      "budget": "0.5ms",
+      "cal_value": "NA",
+      "candidates": 0,
+      "choice": "NA",
+      "limit_ms": 0.5,
+      "metric": "i5",
+      "rule": "I5",
+      "selected_cal_p95_ms": "NA"
+    },
+    {
+      "budget": "0.5ms",
+      "cal_value": "NA",
+      "candidates": 0,
+      "choice": "NA",
+      "limit_ms": 0.5,
+      "metric": "coverage_pct",
+      "rule": "Coverage",
+      "selected_cal_p95_ms": "NA"
+    },
+    {
+      "budget": "0.5ms",
+      "cal_value": "NA",
+      "candidates": 0,
+      "choice": "NA",
+      "limit_ms": 0.5,
+      "metric": "coverage_pct",
+      "rule": "Merge",
+      "selected_cal_p95_ms": "NA"
+    },
+    {
+      "budget": "0.5ms",
+      "cal_value": "NA",
+      "candidates": 0,
+      "choice": "NA",
+      "limit_ms": 0.5,
+      "metric": "coverage_pct",
+      "rule": "HigherScore",
+      "selected_cal_p95_ms": "NA"
+    },
+    {
+      "budget": "0.5ms",
+      "cal_value": "NA",
+      "candidates": 0,
+      "choice": "NA",
+      "limit_ms": 0.5,
+      "metric": "coverage_pct",
+      "rule": "FixedMerge",
+      "selected_cal_p95_ms": "NA"
+    },
+    {
+      "budget": "0.75ms",
+      "cal_value": "NA",
+      "candidates": 0,
+      "choice": "NA",
+      "limit_ms": 0.75,
+      "metric": "r5_pct",
+      "rule": "Recall5",
+      "selected_cal_p95_ms": "NA"
+    },
+    {
+      "budget": "0.75ms",
+      "cal_value": "NA",
+      "candidates": 0,
+      "choice": "NA",
+      "limit_ms": 0.75,
+      "metric": "r1_pct",
+      "rule": "Recall1",
+      "selected_cal_p95_ms": "NA"
+    },
+    {
+      "budget": "0.75ms",
+      "cal_value": "NA",
+      "candidates": 0,
+      "choice": "NA",
+      "limit_ms": 0.75,
+      "metric": "first_in_five_pct",
+      "rule": "FirstInFive",
+      "selected_cal_p95_ms": "NA"
+    },
+    {
+      "budget": "0.75ms",
+      "cal_value": "NA",
+      "candidates": 0,
+      "choice": "NA",
+      "limit_ms": 0.75,
+      "metric": "i5",
+      "rule": "I5",
+      "selected_cal_p95_ms": "NA"
+    },
+    {
+      "budget": "0.75ms",
+      "cal_value": "NA",
+      "candidates": 0,
+      "choice": "NA",
+      "limit_ms": 0.75,
+      "metric": "coverage_pct",
+      "rule": "Coverage",
+      "selected_cal_p95_ms": "NA"
+    },
+    {
+      "budget": "0.75ms",
+      "cal_value": "NA",
+      "candidates": 0,
+      "choice": "NA",
+      "limit_ms": 0.75,
+      "metric": "coverage_pct",
+      "rule": "Merge",
+      "selected_cal_p95_ms": "NA"
+    },
+    {
+      "budget": "0.75ms",
+      "cal_value": "NA",
+      "candidates": 0,
+      "choice": "NA",
+      "limit_ms": 0.75,
+      "metric": "coverage_pct",
+      "rule": "HigherScore",
+      "selected_cal_p95_ms": "NA"
+    },
+    {
+      "budget": "0.75ms",
+      "cal_value": "NA",
+      "candidates": 0,
+      "choice": "NA",
+      "limit_ms": 0.75,
+      "metric": "coverage_pct",
+      "rule": "FixedMerge",
+      "selected_cal_p95_ms": "NA"
+    },
+    {
+      "budget": "1ms",
+      "cal_value": "NA",
+      "candidates": 0,
+      "choice": "NA",
+      "limit_ms": 1,
+      "metric": "r5_pct",
+      "rule": "Recall5",
+      "selected_cal_p95_ms": "NA"
+    },
+    {
+      "budget": "1ms",
+      "cal_value": "NA",
+      "candidates": 0,
+      "choice": "NA",
+      "limit_ms": 1,
+      "metric": "r1_pct",
+      "rule": "Recall1",
+      "selected_cal_p95_ms": "NA"
+    },
+    {
+      "budget": "1ms",
+      "cal_value": "NA",
+      "candidates": 0,
+      "choice": "NA",
+      "limit_ms": 1,
+      "metric": "first_in_five_pct",
+      "rule": "FirstInFive",
+      "selected_cal_p95_ms": "NA"
+    },
+    {
+      "budget": "1ms",
+      "cal_value": "NA",
+      "candidates": 0,
+      "choice": "NA",
+      "limit_ms": 1,
+      "metric": "i5",
+      "rule": "I5",
+      "selected_cal_p95_ms": "NA"
+    },
+    {
+      "budget": "1ms",
+      "cal_value": "NA",
+      "candidates": 0,
+      "choice": "NA",
+      "limit_ms": 1,
+      "metric": "coverage_pct",
+      "rule": "Coverage",
+      "selected_cal_p95_ms": "NA"
+    },
+    {
+      "budget": "1ms",
+      "cal_value": "NA",
+      "candidates": 0,
+      "choice": "NA",
+      "limit_ms": 1,
+      "metric": "coverage_pct",
+      "rule": "Merge",
+      "selected_cal_p95_ms": "NA"
+    },
+    {
+      "budget": "1ms",
+      "cal_value": "NA",
+      "candidates": 0,
+      "choice": "NA",
+      "limit_ms": 1,
+      "metric": "coverage_pct",
+      "rule": "HigherScore",
+      "selected_cal_p95_ms": "NA"
+    },
+    {
+      "budget": "1ms",
+      "cal_value": "NA",
+      "candidates": 0,
+      "choice": "NA",
+      "limit_ms": 1,
+      "metric": "coverage_pct",
+      "rule": "FixedMerge",
+      "selected_cal_p95_ms": "NA"
+    },
+    {
+      "budget": "1.5ms",
+      "cal_value": "NA",
+      "candidates": 0,
+      "choice": "NA",
+      "limit_ms": 1.5,
+      "metric": "r5_pct",
+      "rule": "Recall5",
+      "selected_cal_p95_ms": "NA"
+    },
+    {
+      "budget": "1.5ms",
+      "cal_value": "NA",
+      "candidates": 0,
+      "choice": "NA",
+      "limit_ms": 1.5,
+      "metric": "r1_pct",
+      "rule": "Recall1",
+      "selected_cal_p95_ms": "NA"
+    },
+    {
+      "budget": "1.5ms",
+      "cal_value": "NA",
+      "candidates": 0,
+      "choice": "NA",
+      "limit_ms": 1.5,
+      "metric": "first_in_five_pct",
+      "rule": "FirstInFive",
+      "selected_cal_p95_ms": "NA"
+    },
+    {
+      "budget": "1.5ms",
+      "cal_value": "NA",
+      "candidates": 0,
+      "choice": "NA",
+      "limit_ms": 1.5,
+      "metric": "i5",
+      "rule": "I5",
+      "selected_cal_p95_ms": "NA"
+    },
+    {
+      "budget": "1.5ms",
+      "cal_value": "NA",
+      "candidates": 0,
+      "choice": "NA",
+      "limit_ms": 1.5,
+      "metric": "coverage_pct",
+      "rule": "Coverage",
+      "selected_cal_p95_ms": "NA"
+    },
+    {
+      "budget": "1.5ms",
+      "cal_value": "NA",
+      "candidates": 0,
+      "choice": "NA",
+      "limit_ms": 1.5,
+      "metric": "coverage_pct",
+      "rule": "Merge",
+      "selected_cal_p95_ms": "NA"
+    },
+    {
+      "budget": "1.5ms",
+      "cal_value": "NA",
+      "candidates": 0,
+      "choice": "NA",
+      "limit_ms": 1.5,
+      "metric": "coverage_pct",
+      "rule": "HigherScore",
+      "selected_cal_p95_ms": "NA"
+    },
+    {
+      "budget": "1.5ms",
+      "cal_value": "NA",
+      "candidates": 0,
+      "choice": "NA",
+      "limit_ms": 1.5,
+      "metric": "coverage_pct",
+      "rule": "FixedMerge",
+      "selected_cal_p95_ms": "NA"
+    },
+    {
+      "budget": "2ms",
+      "cal_value": "NA",
+      "candidates": 0,
+      "choice": "NA",
+      "limit_ms": 2,
+      "metric": "r5_pct",
+      "rule": "Recall5",
+      "selected_cal_p95_ms": "NA"
+    },
+    {
+      "budget": "2ms",
+      "cal_value": "NA",
+      "candidates": 0,
+      "choice": "NA",
+      "limit_ms": 2,
+      "metric": "r1_pct",
+      "rule": "Recall1",
+      "selected_cal_p95_ms": "NA"
+    },
+    {
+      "budget": "2ms",
+      "cal_value": "NA",
+      "candidates": 0,
+      "choice": "NA",
+      "limit_ms": 2,
+      "metric": "first_in_five_pct",
+      "rule": "FirstInFive",
+      "selected_cal_p95_ms": "NA"
+    },
+    {
+      "budget": "2ms",
+      "cal_value": "NA",
+      "candidates": 0,
+      "choice": "NA",
+      "limit_ms": 2,
+      "metric": "i5",
+      "rule": "I5",
+      "selected_cal_p95_ms": "NA"
+    },
+    {
+      "budget": "2ms",
+      "cal_value": "NA",
+      "candidates": 0,
+      "choice": "NA",
+      "limit_ms": 2,
+      "metric": "coverage_pct",
+      "rule": "Coverage",
+      "selected_cal_p95_ms": "NA"
+    },
+    {
+      "budget": "2ms",
+      "cal_value": "NA",
+      "candidates": 0,
+      "choice": "NA",
+      "limit_ms": 2,
+      "metric": "coverage_pct",
+      "rule": "Merge",
+      "selected_cal_p95_ms": "NA"
+    },
+    {
+      "budget": "2ms",
+      "cal_value": "NA",
+      "candidates": 0,
+      "choice": "NA",
+      "limit_ms": 2,
+      "metric": "coverage_pct",
+      "rule": "HigherScore",
+      "selected_cal_p95_ms": "NA"
+    },
+    {
+      "budget": "2ms",
+      "cal_value": "NA",
+      "candidates": 0,
+      "choice": "NA",
+      "limit_ms": 2,
+      "metric": "coverage_pct",
+      "rule": "FixedMerge",
+      "selected_cal_p95_ms": "NA"
+    },
+    {
+      "budget": "3ms",
+      "cal_value": 95.1955307,
+      "candidates": 9,
+      "choice": "E128",
+      "limit_ms": 3,
+      "metric": "r5_pct",
+      "rule": "Recall5",
+      "selected_cal_p95_ms": 2.9515819999999997
+    },
+    {
+      "budget": "3ms",
+      "cal_value": 93.2960894,
+      "candidates": 9,
+      "choice": "E128",
+      "limit_ms": 3,
+      "metric": "r1_pct",
+      "rule": "Recall1",
+      "selected_cal_p95_ms": 2.9515819999999997
+    },
+    {
+      "budget": "3ms",
+      "cal_value": 93.2960894,
+      "candidates": 9,
+      "choice": "E128",
+      "limit_ms": 3,
+      "metric": "first_in_five_pct",
+      "rule": "FirstInFive",
+      "selected_cal_p95_ms": 2.9515819999999997
+    },
+    {
+      "budget": "3ms",
+      "cal_value": 0.9954514550710102,
+      "candidates": 9,
+      "choice": "E128",
+      "limit_ms": 3,
+      "metric": "i5",
+      "rule": "I5",
+      "selected_cal_p95_ms": 2.9515819999999997
+    },
+    {
+      "budget": "3ms",
+      "cal_value": 48.8826816,
+      "candidates": 9,
+      "choice": "E128",
+      "limit_ms": 3,
+      "metric": "coverage_pct",
+      "rule": "Coverage",
+      "selected_cal_p95_ms": 2.9515819999999997
+    },
+    {
+      "budget": "3ms",
+      "cal_value": "NA",
+      "candidates": 0,
+      "choice": "NA",
+      "limit_ms": 3,
+      "metric": "coverage_pct",
+      "rule": "Merge",
+      "selected_cal_p95_ms": "NA"
+    },
+    {
+      "budget": "3ms",
+      "cal_value": "NA",
+      "candidates": 0,
+      "choice": "NA",
+      "limit_ms": 3,
+      "metric": "coverage_pct",
+      "rule": "HigherScore",
+      "selected_cal_p95_ms": "NA"
+    },
+    {
+      "budget": "3ms",
+      "cal_value": "NA",
+      "candidates": 0,
+      "choice": "NA",
+      "limit_ms": 3,
+      "metric": "coverage_pct",
+      "rule": "FixedMerge",
+      "selected_cal_p95_ms": "NA"
+    },
+    {
+      "budget": "4ms",
+      "cal_value": 97.3743017,
+      "candidates": 13,
+      "choice": "E256",
+      "limit_ms": 4,
+      "metric": "r5_pct",
+      "rule": "Recall5",
+      "selected_cal_p95_ms": 3.879401949999999
+    },
+    {
+      "budget": "4ms",
+      "cal_value": 95.2513966,
+      "candidates": 13,
+      "choice": "E256",
+      "limit_ms": 4,
+      "metric": "r1_pct",
+      "rule": "Recall1",
+      "selected_cal_p95_ms": 3.879401949999999
+    },
+    {
+      "budget": "4ms",
+      "cal_value": 95.2513966,
+      "candidates": 13,
+      "choice": "E256",
+      "limit_ms": 4,
+      "metric": "first_in_five_pct",
+      "rule": "FirstInFive",
+      "selected_cal_p95_ms": 3.879401949999999
+    },
+    {
+      "budget": "4ms",
+      "cal_value": 0.9974893915517145,
+      "candidates": 13,
+      "choice": "E256",
+      "limit_ms": 4,
+      "metric": "i5",
+      "rule": "I5",
+      "selected_cal_p95_ms": 3.879401949999999
+    },
+    {
+      "budget": "4ms",
+      "cal_value": 49.7206704,
+      "candidates": 13,
+      "choice": "E256",
+      "limit_ms": 4,
+      "metric": "coverage_pct",
+      "rule": "Coverage",
+      "selected_cal_p95_ms": 3.879401949999999
+    },
+    {
+      "budget": "4ms",
+      "cal_value": "NA",
+      "candidates": 0,
+      "choice": "NA",
+      "limit_ms": 4,
+      "metric": "coverage_pct",
+      "rule": "Merge",
+      "selected_cal_p95_ms": "NA"
+    },
+    {
+      "budget": "4ms",
+      "cal_value": "NA",
+      "candidates": 0,
+      "choice": "NA",
+      "limit_ms": 4,
+      "metric": "coverage_pct",
+      "rule": "HigherScore",
+      "selected_cal_p95_ms": "NA"
+    },
+    {
+      "budget": "4ms",
+      "cal_value": "NA",
+      "candidates": 0,
+      "choice": "NA",
+      "limit_ms": 4,
+      "metric": "coverage_pct",
+      "rule": "FixedMerge",
+      "selected_cal_p95_ms": "NA"
+    },
+    {
+      "budget": "MergeP95",
+      "cal_value": 97.3743017,
+      "candidates": 15,
+      "choice": "E256",
+      "limit_ms": 5.129900599999999,
+      "metric": "r5_pct",
+      "rule": "Recall5",
+      "selected_cal_p95_ms": 3.879401949999999
+    },
+    {
+      "budget": "MergeP95",
+      "cal_value": 95.2513966,
+      "candidates": 15,
+      "choice": "E256",
+      "limit_ms": 5.129900599999999,
+      "metric": "r1_pct",
+      "rule": "Recall1",
+      "selected_cal_p95_ms": 3.879401949999999
+    },
+    {
+      "budget": "MergeP95",
+      "cal_value": 95.2513966,
+      "candidates": 15,
+      "choice": "E256",
+      "limit_ms": 5.129900599999999,
+      "metric": "first_in_five_pct",
+      "rule": "FirstInFive",
+      "selected_cal_p95_ms": 3.879401949999999
+    },
+    {
+      "budget": "MergeP95",
+      "cal_value": 0.9974893915517145,
+      "candidates": 15,
+      "choice": "E256",
+      "limit_ms": 5.129900599999999,
+      "metric": "i5",
+      "rule": "I5",
+      "selected_cal_p95_ms": 3.879401949999999
+    },
+    {
+      "budget": "MergeP95",
+      "cal_value": 49.7206704,
+      "candidates": 15,
+      "choice": "E256",
+      "limit_ms": 5.129900599999999,
+      "metric": "coverage_pct",
+      "rule": "Coverage",
+      "selected_cal_p95_ms": 3.879401949999999
+    },
+    {
+      "budget": "MergeP95",
+      "cal_value": 49.4413408,
+      "candidates": 1,
+      "choice": "M_C256_P24x100",
+      "limit_ms": 5.129900599999999,
+      "metric": "coverage_pct",
+      "rule": "Merge",
+      "selected_cal_p95_ms": 5.129900599999999
+    },
+    {
+      "budget": "MergeP95",
+      "cal_value": 48.0446927,
+      "candidates": 1,
+      "choice": "S_C256_P24x100",
+      "limit_ms": 5.129900599999999,
+      "metric": "coverage_pct",
+      "rule": "HigherScore",
+      "selected_cal_p95_ms": 5.050865949999999
+    },
+    {
+      "budget": "MergeP95",
+      "cal_value": 49.4413408,
+      "candidates": 1,
+      "choice": "M_C256_P24x100",
+      "limit_ms": 5.129900599999999,
+      "metric": "coverage_pct",
+      "rule": "FixedMerge",
+      "selected_cal_p95_ms": 5.129900599999999
+    }
+  ]
+}

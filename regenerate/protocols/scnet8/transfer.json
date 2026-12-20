@@ -1,0 +1,12 @@
+{
+  "hashes": {
+    "scnet8-11.zip": "8361a4c51bcd109ea003628adeac625f4c8a76eb86c07df0ff8b27747da85681",
+    "scnet8-23.zip": "1a6111f6ac94cbc671e3da90e6e39d56abb8cfc1605c95cf733d4ca943381926",
+    "scnet8-37.zip": "16b5176f946a5450b2173b1cd0926309c600b938f3d18dbcc36a16e117862607",
+    "scnet8-v1.zip": "a22f9d92b5f91d1c57037de84d366414bb2e370949d1e964c9e86171dd00f84f",
+    "scnet8-v2.zip": "4dece92bd31ba2340b3771988f1676d72181b061a33f75b0e020b63ce9da2660"
+  },
+  "manifest_sha": "f387299a5dfabf4eb88e4d90b151088c65c58a879e8e17fef0c9c509c7c2e41f",
+  "raw_bytes": 17477628904,
+  "transfer_bytes": 2924275085
+}

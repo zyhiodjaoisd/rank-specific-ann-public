@@ -1,0 +1,323 @@
+{
+  "11_C": {
+    "letter": "C",
+    "settings": [
+      "fp32",
+      true,
+      16,
+      40
+    ],
+    "rng": {
+      "level": 11,
+      "shuffle": 17120011,
+      "pqsample": 13122026,
+      "pqinit": 1312
+    },
+    "batch": 50000,
+    "threads": 12,
+    "build_s": 32.92660349999642,
+    "peak_build_rss_bytes": 4161220608,
+    "bytes": 1680268666,
+    "sha": "6ac474166b2de2ce1897704fdf5c5251b091e18fc3f107f7c84acb2b5d345b50",
+    "level_sha": "a11eb69b1367775bf417abe722432a13e31453488bde924b07df35bf8e99df10",
+    "graph_sha": "0f52f20ea8db89e6fac165c5e6cf4fe16113ab9edf23706013e5a45d4feead9f",
+    "order_sha": "11617ad18ea34f2a6e5ab6f1074c4f50c8d58aaaaf466a379d471fc867f4fc93",
+    "faiss": "1.16.0",
+    "python": "3.14.5",
+    "numpy": "2.4.6",
+    "lock": "af350967800a20e0fd9bb03fd22a6899b628445f070c8479b58769fbc5fc2730"
+  },
+  "11_D": {
+    "letter": "D",
+    "settings": [
+      "fp32",
+      true,
+      16,
+      200
+    ],
+    "rng": {
+      "level": 11,
+      "shuffle": 17120011,
+      "pqsample": 13122026,
+      "pqinit": 1312
+    },
+    "batch": 50000,
+    "threads": 12,
+    "build_s": 155.36289250000118,
+    "peak_build_rss_bytes": 4161830912,
+    "bytes": 1680268666,
+    "sha": "a2b53531aa5e2bd154056d29a7b83d6cb71cf1d1f499e96ceb6fc2c782f571ac",
+    "level_sha": "a11eb69b1367775bf417abe722432a13e31453488bde924b07df35bf8e99df10",
+    "graph_sha": "02c0ff9eeb7e407db650ac5a95d1d8e76cc643188656506a5e63350a7f9e4b7d",
+    "order_sha": "11617ad18ea34f2a6e5ab6f1074c4f50c8d58aaaaf466a379d471fc867f4fc93",
+    "faiss": "1.16.0",
+    "python": "3.14.5",
+    "numpy": "2.4.6",
+    "lock": "af350967800a20e0fd9bb03fd22a6899b628445f070c8479b58769fbc5fc2730"
+  },
+  "11_E": {
+    "letter": "E",
+    "settings": [
+      "fp32",
+      true,
+      32,
+      200
+    ],
+    "rng": {
+      "level": 11,
+      "shuffle": 17120011,
+      "pqsample": 13122026,
+      "pqinit": 1312
+    },
+    "batch": 50000,
+    "threads": 12,
+    "build_s": 243.25375489999715,
+    "peak_build_rss_bytes": 4031348736,
+    "bytes": 1808118882,
+    "sha": "b71a439bf39cd7dc098e67b66339c25ecff1123d36000708d3a4a8eb50a86dae",
+    "level_sha": "bf08962239ead267a833185361b73e59f02ed83e87a01c0a15bbcebf3c05a4b2",
+    "graph_sha": "80c8fa8adfea3f0b26fdb0da2a9fd136d6f18e695df7855239728a34d2fa4666",
+    "order_sha": "11617ad18ea34f2a6e5ab6f1074c4f50c8d58aaaaf466a379d471fc867f4fc93",
+    "faiss": "1.16.0",
+    "python": "3.14.5",
+    "numpy": "2.4.6",
+    "lock": "af350967800a20e0fd9bb03fd22a6899b628445f070c8479b58769fbc5fc2730"
+  },
+  "11_P": {
+    "sha": "786d7d0e548fcf417dd369d46d0cf2cd10763e926421fd8bc206f1e40bfdfd13",
+    "bytes": 57974452,
+    "peak_build_rss_bytes": 1842888704,
+    "build_s": 20.85316170000442,
+    "changed_archive": null,
+    "train_sha": "8e96b1ab6df592bd47ba3ab0921a3e4336509baf38b2239bc02cf0b697b8e588",
+    "rng": {
+      "level": 11,
+      "shuffle": 17120011,
+      "pqsample": 13122026,
+      "pqinit": 1312
+    },
+    "params": {
+      "nlist": 1024,
+      "M": 48,
+      "bits": 8,
+      "train": 65536,
+      "batch": 20000,
+      "iterations": 15,
+      "threads": 6
+    }
+  },
+  "23_C": {
+    "letter": "C",
+    "settings": [
+      "fp32",
+      true,
+      16,
+      40
+    ],
+    "rng": {
+      "level": 23,
+      "shuffle": 17120023,
+      "pqsample": 23,
+      "pqinit": 23
+    },
+    "batch": 50000,
+    "threads": 12,
+    "build_s": 32.22578320000321,
+    "peak_build_rss_bytes": 4161441792,
+    "bytes": 1680253306,
+    "sha": "07ad5eb43adbd646a876259671e4660e41346a661bae660acaad750e6fc0448f",
+    "level_sha": "eed48f6a1538d7f73be5387ccb48e9b6e19b787148cf01eef51cd218e42de2ee",
+    "graph_sha": "235ce557d089c8f0d1f5f9bd9ba393e4addb47c276551ce5c6e19c8b09c02a4c",
+    "order_sha": "428046a279680510a164ad6ad9a7d40a812e541b2310f50189625cb2924e8140",
+    "faiss": "1.16.0",
+    "python": "3.14.5",
+    "numpy": "2.4.6",
+    "lock": "af350967800a20e0fd9bb03fd22a6899b628445f070c8479b58769fbc5fc2730"
+  },
+  "23_D": {
+    "letter": "D",
+    "settings": [
+      "fp32",
+      true,
+      16,
+      200
+    ],
+    "rng": {
+      "level": 23,
+      "shuffle": 17120023,
+      "pqsample": 23,
+      "pqinit": 23
+    },
+    "batch": 50000,
+    "threads": 12,
+    "build_s": 157.3573510999995,
+    "peak_build_rss_bytes": 4162002944,
+    "bytes": 1680253306,
+    "sha": "6362ad7e0b6060c3d6afc95ab811e19a62f47b099ce49b696d1e3794ab9a93a6",
+    "level_sha": "eed48f6a1538d7f73be5387ccb48e9b6e19b787148cf01eef51cd218e42de2ee",
+    "graph_sha": "7f871aa1e09eefde5493a3b31074b7413270d46e253426e6950be8de05d07e60",
+    "order_sha": "428046a279680510a164ad6ad9a7d40a812e541b2310f50189625cb2924e8140",
+    "faiss": "1.16.0",
+    "python": "3.14.5",
+    "numpy": "2.4.6",
+    "lock": "af350967800a20e0fd9bb03fd22a6899b628445f070c8479b58769fbc5fc2730"
+  },
+  "23_E": {
+    "letter": "E",
+    "settings": [
+      "fp32",
+      true,
+      32,
+      200
+    ],
+    "rng": {
+      "level": 23,
+      "shuffle": 17120023,
+      "pqsample": 23,
+      "pqinit": 23
+    },
+    "batch": 50000,
+    "threads": 12,
+    "build_s": 227.9901619000011,
+    "peak_build_rss_bytes": 4257460224,
+    "bytes": 1808121826,
+    "sha": "a07f271c7cfb1d1e6a2c5b56cfe2bd55ffbae9faa11943d06d4aa7a25e6335ff",
+    "level_sha": "dc16c1cffb066635c1a25ca9f3a082ec46510bd56ac7e3d83799588f2db7c74b",
+    "graph_sha": "9bfccba56d67d45df5177c6860cc7cb0514bf9ab5c7395fa7bf9308a8ec98517",
+    "order_sha": "428046a279680510a164ad6ad9a7d40a812e541b2310f50189625cb2924e8140",
+    "faiss": "1.16.0",
+    "python": "3.14.5",
+    "numpy": "2.4.6",
+    "lock": "af350967800a20e0fd9bb03fd22a6899b628445f070c8479b58769fbc5fc2730"
+  },
+  "23_P": {
+    "sha": "94a05cdb4c16937bf41286560b9160d4c8b21aa3d44dd698a15bfd05c8577842",
+    "bytes": 57974452,
+    "peak_build_rss_bytes": 1844400128,
+    "build_s": 22.519387200001802,
+    "changed_archive": null,
+    "train_sha": "156be879e6117c7ba83285d2686904e624c67fa9553544748025cd4b586b2297",
+    "rng": {
+      "level": 23,
+      "shuffle": 17120023,
+      "pqsample": 23,
+      "pqinit": 23
+    },
+    "params": {
+      "nlist": 1024,
+      "M": 48,
+      "bits": 8,
+      "train": 65536,
+      "batch": 20000,
+      "iterations": 15,
+      "threads": 6
+    }
+  },
+  "37_C": {
+    "letter": "C",
+    "settings": [
+      "fp32",
+      true,
+      16,
+      40
+    ],
+    "rng": {
+      "level": 37,
+      "shuffle": 17120037,
+      "pqsample": 37,
+      "pqinit": 37
+    },
+    "batch": 50000,
+    "threads": 12,
+    "build_s": 42.899877900000035,
+    "peak_build_rss_bytes": 3787829248,
+    "bytes": 1680287290,
+    "sha": "63018ffc5a1bdb217b86eb9fc37f1404de3eee31bb4f9951149646db4d19a15a",
+    "level_sha": "3edd190bf6ba27f734270f65f5cd53d013659f01bc46c5595338394bf0e4a1ae",
+    "graph_sha": "08a93f8ace441facfb5857172957ed9e2ad5f6ee40edf86620e182b69c550f51",
+    "order_sha": "05eba5931ad621466ffa80f9d106c9feca70361fbe9b0a819963dba0a1fe8ef2",
+    "faiss": "1.16.0",
+    "python": "3.14.5",
+    "numpy": "2.4.6",
+    "lock": "af350967800a20e0fd9bb03fd22a6899b628445f070c8479b58769fbc5fc2730"
+  },
+  "37_D": {
+    "letter": "D",
+    "settings": [
+      "fp32",
+      true,
+      16,
+      200
+    ],
+    "rng": {
+      "level": 37,
+      "shuffle": 17120037,
+      "pqsample": 37,
+      "pqinit": 37
+    },
+    "batch": 50000,
+    "threads": 12,
+    "build_s": 199.48467869999996,
+    "peak_build_rss_bytes": 4161609728,
+    "bytes": 1680287290,
+    "sha": "58652a145156bdb64935b927c17a9ecebf07664d8094106f1091c643211d25d4",
+    "level_sha": "3edd190bf6ba27f734270f65f5cd53d013659f01bc46c5595338394bf0e4a1ae",
+    "graph_sha": "a3c8ce5dddf114f5612534918f98899d0a5aa420d0bfcd4893ded15f0e7aeb22",
+    "order_sha": "05eba5931ad621466ffa80f9d106c9feca70361fbe9b0a819963dba0a1fe8ef2",
+    "faiss": "1.16.0",
+    "python": "3.14.5",
+    "numpy": "2.4.6",
+    "lock": "af350967800a20e0fd9bb03fd22a6899b628445f070c8479b58769fbc5fc2730"
+  },
+  "37_E": {
+    "letter": "E",
+    "settings": [
+      "fp32",
+      true,
+      32,
+      200
+    ],
+    "rng": {
+      "level": 37,
+      "shuffle": 17120037,
+      "pqsample": 37,
+      "pqinit": 37
+    },
+    "batch": 50000,
+    "threads": 12,
+    "build_s": 267.5410803,
+    "peak_build_rss_bytes": 4258168832,
+    "bytes": 1808179682,
+    "sha": "fa437d34b441f0a2644c24cc058ae82a776155e59062dce6c9aec0e6390c5642",
+    "level_sha": "be7bd2620ef06d665f66b0614224e1038a6f1f645638c79318d4736e08864e16",
+    "graph_sha": "f68e0c56f8c64c40d1661a706432dba3e8ad77f40f6ebf8458b8ace027e23a6d",
+    "order_sha": "05eba5931ad621466ffa80f9d106c9feca70361fbe9b0a819963dba0a1fe8ef2",
+    "faiss": "1.16.0",
+    "python": "3.14.5",
+    "numpy": "2.4.6",
+    "lock": "af350967800a20e0fd9bb03fd22a6899b628445f070c8479b58769fbc5fc2730"
+  },
+  "37_P": {
+    "sha": "b2668e486a6eaca8e48f2117831f17719ef7812823a438e5964ecd3316e0f82a",
+    "bytes": 57974452,
+    "peak_build_rss_bytes": 1844674560,
+    "build_s": 22.974786600003426,
+    "changed_archive": null,
+    "train_sha": "aa4e7f76073acd8ddb3e9a59316d0c9d820a3ae7215919109c4728def059ef84",
+    "rng": {
+      "level": 37,
+      "shuffle": 17120037,
+      "pqsample": 37,
+      "pqinit": 37
+    },
+    "params": {
+      "nlist": 1024,
+      "M": 48,
+      "bits": 8,
+      "train": 65536,
+      "batch": 20000,
+      "iterations": 15,
+      "threads": 6
+    }
+  }
+}

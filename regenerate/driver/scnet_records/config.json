@@ -1,0 +1,106 @@
+{
+  "seed": 11,
+  "seeds": [
+    11,
+    23,
+    37
+  ],
+  "blocks": 10000,
+  "encoder_batch": 64,
+  "max_length": 256,
+  "h_batch": 50000,
+  "threads": 12,
+  "h_ef": [
+    128,
+    256,
+    512,
+    1024,
+    2048
+  ],
+  "pq_menu": [
+    [
+      24,
+      100
+    ],
+    [
+      48,
+      100
+    ],
+    [
+      64,
+      200
+    ],
+    [
+      128,
+      400
+    ]
+  ],
+  "pq": {
+    "nlist": 1024,
+    "M": 48,
+    "bits": 8,
+    "train": 65536,
+    "batch": 20000,
+    "iterations": 15,
+    "threads": 6
+  },
+  "rng": {
+    "level": 11,
+    "shuffle": 17120011,
+    "pqsample": 13122026,
+    "pqinit": 1312
+  },
+  "conditions": {
+    "A": [
+      "mixed",
+      false,
+      16,
+      40
+    ],
+    "B": [
+      "fp32",
+      false,
+      16,
+      40
+    ],
+    "C": [
+      "fp32",
+      true,
+      16,
+      40
+    ],
+    "D": [
+      "fp32",
+      true,
+      16,
+      200
+    ],
+    "E": [
+      "fp32",
+      true,
+      32,
+      200
+    ]
+  },
+  "splits": [
+    358,
+    800,
+    400,
+    2000
+  ],
+  "weight": "daba5cfd2d8b31cf89b4215ae0642e1ce2447f9bb2e4fce4f551611cd3912bba",
+  "fixed_pair": [
+    256,
+    24,
+    100
+  ],
+  "calibration": {
+    "band": [
+      90,
+      93
+    ],
+    "max_pair_diff": 1,
+    "center": 91.5
+  },
+  "eps": 1e-12
+}

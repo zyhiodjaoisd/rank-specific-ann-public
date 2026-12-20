@@ -3,7 +3,7 @@ message: "Please cite the research artifact if you use these analyses."
 title: "When Recall@5 Misleads: Rank-Specific ANN Errors and Evidence Coverage in Multi-Hop Retrieval"
 type: software
 authors:
-  - family-names: "ZHOU"
+  - family-names: "Zhou"
     given-names: "Yuhang"
     affiliation: "University of Electronic Science and Technology of China"
     orcid: "https://orcid.org/0009-0009-0899-8614"
@@ -13,3 +13,8 @@ keywords:
   - vector indexes
   - evidence coverage
   - experimental evaluation
+version: "2.0.0"
+repository-code: "https://github.com/zyhiodjaoisd/rank-specific-ann-public"
+license:
+  - MIT
+  - CC-BY-4.0

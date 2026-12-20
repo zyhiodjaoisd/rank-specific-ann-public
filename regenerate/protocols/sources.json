@@ -1,0 +1,47 @@
+{
+  "musique.jsonl": {
+    "set": "main",
+    "sha256": "15fa63794d18a94ce12411aca6e2327e65b6e83b0b1490efab3f1962e48abf3b",
+    "url": "https://github.com/StonyBrookNLP/musique"
+  },
+  "validation.parquet": {
+    "set": "main",
+    "sha256": "c20b638ca82b21d04fe12e14ff417ad05153d4d215a65de54497fca4e972f7c6",
+    "url": "https://huggingface.co/datasets/hotpotqa/hotpot_qa/resolve/1908d6afbbead072334abe2965f91bd2709910ab/distractor/validation-00000-of-00001.parquet"
+  },
+  "hotpot_train0.parquet": {
+    "set": "main",
+    "sha256": "76d3bb3048a7cc73c1958107c0c5872a00d7e7d00c105b81e92f6769e7822e68",
+    "url": "https://huggingface.co/datasets/hotpotqa/hotpot_qa/resolve/1908d6afbbead072334abe2965f91bd2709910ab/distractor/train-00000-of-00002.parquet"
+  },
+  "wiki_source/wiki.parquet": {
+    "set": "main",
+    "sha256": "382e7f6f09e488b24793a7f7cfc659879d5a22da2cf2efec6491665f0c019677",
+    "url": "https://huggingface.co/datasets/wikimedia/wikipedia/resolve/b04c8d1ceb2f5cd4588862100d08de323dccfbaa/20231101.en/train-00000-of-00041.parquet"
+  },
+  "squad.parquet": {
+    "set": "main",
+    "sha256": "ea7f52bac024f6b1bdc7aaa2a4ee302cba8c2fdc8d4a235cf18a9a5196b6175b",
+    "url": "https://huggingface.co/datasets/rajpurkar/squad/resolve/7b6d24c440a36b6815f21b70d25016731768db1f/plain_text/train-00000-of-00001.parquet"
+  },
+  "external2/validation.parquet": {
+    "set": "external",
+    "sha256": "408e2dbb28edc6c8b9ca3ba0c94d4fc7bf17ffb923766593a3a7f546ab4cba59",
+    "url": "https://huggingface.co/datasets/framolfese/2WikiMultihopQA/resolve/fe713bfbd1afbca1a65246741a75890405d56a3a/data/validation-00000-of-00001.parquet"
+  },
+  "external2/train-00000.parquet": {
+    "set": "external",
+    "sha256": "954842f2fade23d31438483304b298626adee4767bb467c2ae78cc5ce313d613",
+    "url": "https://huggingface.co/datasets/framolfese/2WikiMultihopQA/resolve/fe713bfbd1afbca1a65246741a75890405d56a3a/data/train-00000-of-00002.parquet"
+  },
+  "bge.onnx": {
+    "set": "both",
+    "sha256": "828e1496d7fabb79cfa4dcd84fa38625c0d3d21da474a00f08db0f559940cf35",
+    "url": "https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/onnx/model.onnx"
+  },
+  "tokenizer.json": {
+    "set": "both",
+    "sha256": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+    "url": "https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/tokenizer.json"
+  }
+}

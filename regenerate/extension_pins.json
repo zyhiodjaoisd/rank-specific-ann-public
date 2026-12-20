@@ -1,0 +1,116 @@
+{
+  "external2": {
+    "validation.parquet": "408e2dbb28edc6c8b9ca3ba0c94d4fc7bf17ffb923766593a3a7f546ab4cba59",
+    "train-00000.parquet": "954842f2fade23d31438483304b298626adee4767bb467c2ae78cc5ce313d613",
+    "vectors.npy": "78064d5f38774a25943c3b30b5ebb53af1724e152df0422463dbdc997b2b5f99",
+    "tokens.npy": "ba989d4f40d00b02ef83dcfd0c52b204835e7d6bf5534faf16f6365786c90466",
+    "cases.json": "8180a7f2cc04500ad323e7f861aac49bc617f63e27e2cd6f71d9072a263e01d9",
+    "titles.json": "029e1c595605963efbf6a6472bdd697305b57d1d91312200f6f43a6ad279b483",
+    "texts.json": "ec17f74b3bf902e2c85a7860c9ab704de00b9152c27716debfadb883de92d735",
+    "h5.json": "2917494d0ff6714f4774188b6029657a682e153b8d739c91dc78f14666467782",
+    "ranks.json": "a585cf615a580f37f8cdfd3f298fa425f30c0e820bf8ba6513f440f32f94184d",
+    "exact.json": "b177ebd9c041265120bc75776e8941d44f130da1bfbef5895b78c03fa45b4ab0",
+    "summary.csv": "6518bca296c1a358fd38a094e54651167db0bf7a7ae0d702622ed31db233783f"
+  },
+  "enriched": {
+    "slice.npz": "3b4c887c59b543fd8c02189b672d8476dbcb6a1ee48b8f140f7ddec0763e534a",
+    "bge.npy": "1db6aa46c29afdc2d51aa4ec71434ce02f6e229448daec6cc06768432b200741",
+    "e5.npy": "68f8ea97ba2c5af2bd686b1940ae2dc3879c5840ad90e16d7d03af7d47d4d996",
+    "tokens.npy": "b9ad4cad9ed783fdfc0b874213d91b79d87434e141f264467f67e2858e5ea87b",
+    "length.npy": "d086ce38fe8aa2da34dcb4620759fba39fed5b5d4bf2697df285a5e2938e6b1e"
+  },
+  "wiki": {
+    "gold.npy": "a959fe3761376998644995fa5dca173216441ba1da5cf9cfe5571dfded584171",
+    "row_hash.npy": "532d08dbb08d59db49ea944f45c340b4d8b343c94b80219054b97963d4b3e681",
+    "nb.i32": "b07889c25d369ef407b3a42609fd90d0bcc3f467d10587358e33f026678adfb2",
+    "off.npy": "231628b48e67177a54f4e9391f160f2a15b5ab318efdcb6af58cb4975b333d6b",
+    "bge_cal.npy": "7b5f1610cca20a762e1ebfc14c9c1974218806a028c487619913886c33cf5cde",
+    "bge.npy": "50bec008b6afb76d9edd328faf4eb5235e2e6ca3138634e54eb5221898a80f13",
+    "e5.npy": "674cc9e855acc892f0d543e00c69d04f7f1780a5fd4e3e62ab9355a9ad938403",
+    "tokens.npy": "a6124fed7df9b7af8aff686dc0e24d4b7917f6be7b5a2e1eee930a649a333929"
+  },
+  "e5_model": "d0d559c47d5f71b1d280b13b62a2657f3e3bc70c0786f9ab91a36545e6a8f693",
+  "nemo": {
+    "E": "b8690bfa55baf72cfba7605ff4307372460e91c7f18552456ae4acf17a305632",
+    "P": "4277e2a421f91a5eb9dea84169dba671f409652f82e4385c014c56d04b976fbf"
+  },
+  "prompt_sets": {
+    "nemo": "c323893cd533fb268b5e742757e4b6ed259db54caff5dafe10d0cd303adfeaaf",
+    "t09": "d39ccdb560631c38d3cbfa6d0a9d11398acc34f10bc9dd4e1cc22f7daa94cf76"
+  },
+  "responses": {
+    "nemo": "e70a4257516f64129bfb2d03ef2a48f98e8b3988dba549384bae5315acba5e8f",
+    "qwen": "6756bba66025ee9ce4f6cadfeae79cbd087b9de6cda3350a1269dbf1febd99ff",
+    "gemma": "ab2b26eccc0fd5df9c7d8fdc4fd59758705d2a721a623c8c9b5279aa50e880cc"
+  },
+  "T09": {
+    "qwen": {
+      "second": [
+        15.53,
+        10.3,
+        20.85
+      ],
+      "interaction": [
+        -3,
+        -9.73,
+        3.71
+      ]
+    },
+    "gemma": {
+      "second": [
+        17.55,
+        12.76,
+        22.33
+      ],
+      "interaction": [
+        -1.83,
+        -7.84,
+        4.1
+      ]
+    }
+  },
+  "tables": {
+    "by_seed.csv": "fec8ef5e4bad42a341370be49fd86d28b863e32bb8b7ce2853ec6567319b0797",
+    "matching.csv": "51e54d00ec55d067392023461e078337aa6a694cfd013a98ba9305d317411b59",
+    "summary.csv": "567b479656d401f007218b379d0d48f929121711760828cd4099345e087f7f8b",
+    "ties.csv": "89d9450ef091c71c001537c3151fbf0c92c466015434b7a995a88ff0ad12101a",
+    "collisions.csv": "f7d7ddde5eecc2f9e031605ba056e388b790d43d00a6f893a4db17c5fa189f5b",
+    "repairs.csv": "ed50e2d87bdc2e0b58b9a9100ecd6bc1e63c5cee62b3b0c36a2e378ec15e7428",
+    "starts.csv": "d77b9bfcb4f6b9cada3ed048c9c29ca05c095a944f39e127286214231915f186"
+  },
+  "traces": {
+    "bge_11.npz": "376461e11e056393f3723145749d62a362e02c892c779682a3886a3b742b255d",
+    "wiki/bge_11.npz": "7e3f6c7d35638d04dec4439ffcdfe8c4063e25ff44937e3e95cb3582b726d409",
+    "e5_11.npz": "49737aad5f33fbd0b5f9f5c434db948b18bb57bc60b1be10e6066c88226c41cd",
+    "wiki/e5_11.npz": "c72478d790e531870247f24551866a407a65f227d452cba8f4583ebaa2e93a15",
+    "bge_23.npz": "c4273e218b328630d9ed3aaa8ca346e25e3e2104fc76535646e80ac0002a3b8a",
+    "wiki/bge_23.npz": "3fe205be3af4677c7f6d3b004aad782467938a765605dde61012b06092289c3d",
+    "e5_23.npz": "1e235dcd02bc3c1d855beb03da4fd12b80dd72a03a9ee5eaec376584d708ecb6",
+    "wiki/e5_23.npz": "2e8ed89be8e70736c74831ef80dfc2eae14d639e49e1c432eb53b6dabe97dae9",
+    "bge_37.npz": "3608e544d0750dfd47e3297e941620b8295590ca9259409d9d304340c80d71bb",
+    "wiki/bge_37.npz": "00e1a096059a84ed50d8e12114db4320b01c4cd3b708e47b996a4f303607fe72",
+    "e5_37.npz": "349cae5d636c7c6ee7bbad5fd1531d43266b31ea177a8b55c09ba65177ca3216",
+    "wiki/e5_37.npz": "a84b3c49df8d4a48fbc050ec9b01f6cde0b035be137ee3952e3f8f8632e41656"
+  },
+  "exact": {
+    "bge_exact.npz": "fce4fcc9d7d5b331db6b2cf48a6cd499c59be5d90e81aef19f3134c8db8928ca",
+    "wiki/bge_exact.npz": "f30056e193cb676eaff6f28f2519956d020cc9aba6904b264dcd22b854230fd3",
+    "e5_exact.npz": "537f7d061f85453850f180437ad07e60e3ca42d13feb2ac19c75350a88b1ed27",
+    "wiki/e5_exact.npz": "578e008fde609621403b510db375e229847d743c2d5f89c2417cd6bd048415c3"
+  },
+  "diagnostic": {
+    "mask": "3db27bd7deb9cf5309c3823ab4f52f694df1753dbef81410dfe4d952841069ae",
+    "gold": "40ea766c377335a99be2e14935eb5a83769ce449730ae89342482c513667f5b1",
+    "exact": "a0bb2879a9ae61f22f8cc1399fe67974c1ca4947904ecd75967ba451955bddfb",
+    "H0": "1c2787e6ff33d91ebecbd0660407a8a79ed70d61927097f8d39280318edda9ef",
+    "Hraw": "683bcbf61a8d609c7b680399d4d17d02c3e5e6e696347a05fc684ce9d2db16f3",
+    "H1": "85627fce8c6c1013ee1e747412e3687b82c35208044bb09d45b6fd1ecf9476c2",
+    "H2": "a2fa99a4ea796992d98779e2983771e382019e3d3eeb112b12ce47b67a9f8b45",
+    "H3": "d5840a3d899d9ede00e4da505561247d186782c35f4b8867d52f08b400fb7ea7",
+    "P0": "abe89caf93a3507cd0a40ab4ce2953648c8769bb1bef1ccbc5de38396924c690",
+    "Praw": "44c1c7506c3d4c19a201c80c0b5f8b451ba79bb7920f55e14150f5aedf93f07c",
+    "P1": "ce7b8d4a2490b54706998966058da2f8963b39d48d83b90e8571ee9620daaf9f",
+    "P2": "ea2a310a28f91f25e97b49efc50e9ebd8516a0d81d5d91c57e9616542a94d4b5",
+    "P3": "d5840a3d899d9ede00e4da505561247d186782c35f4b8867d52f08b400fb7ea7"
+  }
+}
