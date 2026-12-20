@@ -1,0 +1,5 @@
+study,encoder,total,ties,same_token_ties,joint_strict,common_ties,candidates_passing
+enriched,bge,2000,8,NA,1990,4,NA
+enriched,e5,2000,6,NA,1990,4,NA
+wiki,bge,2000,796,796,1036,492,589
+wiki,e5,2000,660,660,1036,492,589

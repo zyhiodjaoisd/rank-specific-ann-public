@@ -1,0 +1,7 @@
+tokenizer_input,total_pairs,identical_pairs,n_questions,still_colliding,all_separated,still_colliding_but_new_ranks_strict
+256,991,991,796,796,0,304
+512,991,985,796,792,4,301
+all,991,985,796,792,4,301
+e5,991,985,796,792,4,301
+norm,991,0,796,0,796,0
+pieces,991,985,796,792,4,301
